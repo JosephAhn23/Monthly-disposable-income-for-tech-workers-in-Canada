@@ -1,0 +1,122 @@
+
+<style>
+  .header { padding: 1rem 0 0.5rem; }
+  .header h2 { font-size: 18px; font-weight: 500; color: var(--color-text-primary); margin: 0 0 4px; }
+  .header p { font-size: 13px; color: var(--color-text-secondary); margin: 0; }
+  .tbl { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 1rem; }
+  .tbl th { font-size: 12px; font-weight: 500; color: var(--color-text-secondary); text-align: left; padding: 8px 12px; border-bottom: 0.5px solid var(--color-border-tertiary); }
+  .tbl td { padding: 11px 12px; border-bottom: 0.5px solid var(--color-border-tertiary); color: var(--color-text-primary); vertical-align: middle; }
+  .tbl tr:last-child td { border-bottom: none; }
+  .tbl tr:hover td { background: var(--color-background-secondary); }
+  .rank { font-weight: 500; color: var(--color-text-secondary); width: 28px; }
+  .city { font-weight: 500; }
+  .bar-wrap { display: flex; align-items: center; gap: 8px; margin-top: 5px; }
+  .bar { height: 8px; border-radius: 4px; }
+  .note { font-size: 11px; color: var(--color-text-tertiary); margin-top: 1rem; line-height: 1.6; }
+  .tag { font-size: 11px; padding: 2px 8px; border-radius: 4px; font-weight: 500; }
+  .best { background: #EAF3DE; color: #3B6D11; }
+  .worst { background: #FCEBEB; color: #A32D2D; }
+  .neg { color: #A32D2D; }
+</style>
+
+<div class="header">
+  <h2>Monthly disposable income for tech workers in Canada</h2>
+  <p>After tax, mortgage (20% down, 25yr, 5.5%), and living costs — ranked best to worst</p>
+</div>
+
+<table class="tbl">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>City</th>
+      <th>Avg tech salary</th>
+      <th>Avg home price</th>
+      <th>Mortgage / mo</th>
+      <th>Take-home / mo</th>
+      <th>Housing + costs</th>
+      <th>Disposable / mo</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="rank">1</td>
+      <td class="city">Edmonton, AB</td>
+      <td>$100,000</td>
+      <td>$430,000</td>
+      <td>$2,300</td>
+      <td>$6,700</td>
+      <td>$3,450</td>
+      <td><strong>$3,250</strong><div class="bar-wrap"><div class="bar" style="width:100%; background:#1D9E75;"></div></div></td>
+      <td><span class="tag best">best</span></td>
+    </tr>
+    <tr>
+      <td class="rank">2</td>
+      <td class="city">Calgary, AB</td>
+      <td>$105,000</td>
+      <td>$580,000</td>
+      <td>$3,100</td>
+      <td>$7,050</td>
+      <td>$4,300</td>
+      <td><strong>$2,750</strong><div class="bar-wrap"><div class="bar" style="width:85%; background:#5DCAA5;"></div></div></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="rank">3</td>
+      <td class="city">Waterloo, ON</td>
+      <td>$105,000</td>
+      <td>$700,000</td>
+      <td>$3,750</td>
+      <td>$6,350</td>
+      <td>$4,900</td>
+      <td><strong>$1,450</strong><div class="bar-wrap"><div class="bar" style="width:45%; background:#9FE1CB;"></div></div></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="rank">4</td>
+      <td class="city">Montreal, QC</td>
+      <td>$95,000</td>
+      <td>$560,000</td>
+      <td>$3,000</td>
+      <td>$5,400</td>
+      <td>$4,050</td>
+      <td><strong>$1,350</strong><div class="bar-wrap"><div class="bar" style="width:42%; background:#9FE1CB;"></div></div></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="rank">5</td>
+      <td class="city">Ottawa, ON</td>
+      <td>$97,000</td>
+      <td>$680,000</td>
+      <td>$3,650</td>
+      <td>$5,900</td>
+      <td>$4,750</td>
+      <td><strong>$1,150</strong><div class="bar-wrap"><div class="bar" style="width:35%; background:#B5D4F4;"></div></div></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="rank">6</td>
+      <td class="city">Toronto, ON</td>
+      <td>$115,000</td>
+      <td>$1,070,000</td>
+      <td>$5,750</td>
+      <td>$6,950</td>
+      <td>$7,150</td>
+      <td><strong class="neg">−$200</strong><div class="bar-wrap"><div class="bar" style="width:6%; background:#F09595;"></div></div></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="rank">7</td>
+      <td class="city">Vancouver, BC</td>
+      <td>$110,000</td>
+      <td>$1,310,000</td>
+      <td>$7,000</td>
+      <td>$6,400</td>
+      <td>$8,400</td>
+      <td><strong class="neg">−$2,000</strong><div class="bar-wrap"><div class="bar" style="width:2%; background:#E24B4A;"></div></div></td>
+      <td><span class="tag worst">worst</span></td>
+    </tr>
+  </tbody>
+</table>
+
+<p class="note">Avg tech salary = gross annual. Take-home after federal + provincial income tax. Alberta has no provincial income tax. Mortgage assumes 20% down, 25yr amortization, ~5.5% rate (Q1 2026). Housing + costs includes mortgage, property tax, utilities, food, and transit.</p>
